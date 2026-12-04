@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/status-development-yellow)
 ![PHP](https://img.shields.io/badge/PHP-7.4+-blue)
 ![MySQL](https://img.shields.io/badge/MySQL-5.7+-blue)
-![License](https://img.shields.io/badge/license-TFG-green)
+![License](https://img.shields.io/badge/license-propietaria-red)
 
 ---
 
@@ -376,7 +376,7 @@ Este es un proyecto educativo de TFG.
 
 ## 📄 Licencia
 
-Proyecto educativo - Todos los derechos reservados para propósitos del TFG.
+Proyecto educativo (TFG) con **código propietario**. Se puede visualizar para evaluar el trabajo, pero no se permite copiarlo, modificarlo ni reutilizarlo sin autorización escrita. Consulta [LICENSE](LICENSE).
 
 ---
 
